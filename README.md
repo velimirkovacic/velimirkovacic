@@ -16,21 +16,26 @@ A separate ETL and BI pipeline for Cinesrijeda data. A Python extractor loads se
 
 [Pipeline and documentation](https://github.com/velimirkovacic/Cinesrijeda-Analytics)
 
+### Lung and colon cancer detection
+A convolutional neural network project for recognizing lung and colon cancer in images, developed for a neural networks course.
+
+[View repository](https://github.com/velimirkovacic/cancer-detection-project)
+
+### Image colorization
+A project using generative adversarial networks to colorize black-and-white images, developed for a digital image processing and analysis course.
+
+[View repository](https://github.com/velimirkovacic/image-colorization-project)
+
 ### Eventko
 A university team project for a calendar-based social network. I worked as project manager and led the backend and database implementation.
 
 [View repository](https://github.com/velimirkovacic/Eventko-webapp-project)
 
-### Shor's algorithm simulator
-A bachelor's thesis project exploring Shor's algorithm through a quantum-computer simulator.
-
-[View repository](https://github.com/velimirkovacic/Shors-algorithm)
-
 ## Other projects
 
+- [Shor's algorithm simulator](https://github.com/velimirkovacic/Shors-algorithm): a bachelor's thesis project exploring Shor's algorithm through a quantum-computer simulator.
 - [Data Mining](https://github.com/velimirkovacic/data-mining): a project for the Data Mining course at the Faculty of Electrical Engineering and Computing, University of Zagreb.
 - [CRYSTALS-Dilithium app](https://github.com/velimirkovacic/CRYSTALS-Dilithium-app): a team project exploring a post-quantum digital-signature algorithm.
-- [Image colorization](https://github.com/velimirkovacic/image-colorization-project) and [medical image classification](https://github.com/velimirkovacic/cancer-detection-project): machine-learning projects.
 
 ## Technologies
 
