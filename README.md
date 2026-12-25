@@ -11,11 +11,6 @@ A film community web application for exploring films, ratings, and monthly theme
 
 [Live application](https://cinesrijeda.velimir-kovacic.from.hr) · [Web application source](https://github.com/velimirkovacic/Cinesrijeda-WebApp) · [Analytics pipeline](https://github.com/velimirkovacic/Cinesrijeda-Analytics)
 
-### Hrast
-A Python Discord music bot with voice playback and track queues, packaged with Docker.
-
-[View repository](https://github.com/velimirkovacic/Hrast)
-
 ### Eventko
 A university team project for a calendar-based social network. I worked as project manager and led the backend and database implementation.
 
@@ -30,7 +25,6 @@ A bachelor's thesis project exploring Shor's algorithm through a quantum-compute
 
 - [CRYSTALS-Dilithium app](https://github.com/velimirkovacic/CRYSTALS-Dilithium-app): a team project exploring a post-quantum digital-signature algorithm.
 - [Image colorization](https://github.com/velimirkovacic/image-colorization-project) and [medical image classification](https://github.com/velimirkovacic/cancer-detection-project): machine-learning projects.
-- [FER assignments](https://github.com/velimirkovacic/FER-assignments): coursework and experiments across algorithms, machine learning, systems, and programming.
 
 ## Technologies
 
