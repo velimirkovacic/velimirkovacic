@@ -26,6 +26,11 @@ A project using generative adversarial networks to colorize black-and-white imag
 
 [View repository](https://github.com/velimirkovacic/image-colorization-project)
 
+### Data Mining
+A project for the Data Mining course at the Faculty of Electrical Engineering and Computing, University of Zagreb.
+
+[View repository](https://github.com/velimirkovacic/data-mining)
+
 ### Eventko
 A university team project for a calendar-based social network. I worked as project manager and led the backend and database implementation.
 
@@ -34,7 +39,6 @@ A university team project for a calendar-based social network. I worked as proje
 ## Other projects
 
 - [Shor's algorithm simulator](https://github.com/velimirkovacic/Shors-algorithm): a bachelor's thesis project exploring Shor's algorithm through a quantum-computer simulator.
-- [Data Mining](https://github.com/velimirkovacic/data-mining): a project for the Data Mining course at the Faculty of Electrical Engineering and Computing, University of Zagreb.
 - [CRYSTALS-Dilithium app](https://github.com/velimirkovacic/CRYSTALS-Dilithium-app): a team project exploring a post-quantum digital-signature algorithm.
 
 ## Technologies
